@@ -1,0 +1,16 @@
+# Env
+.env
+.env.local
+.env.*.local
+
+# Dependencies / build artifacts
+node_modules/
+frontend/dist/
+backend/vendor/
+backend/var/
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
+.vscode/

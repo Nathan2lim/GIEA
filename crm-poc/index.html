@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GIEA CRM — Prévoyance TNS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="layout">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">G</div>
+      <div>
+        <div class="brand-name">GIEA&nbsp;CRM</div>
+        <div class="brand-sub">Prévoyance TNS</div>
+      </div>
+    </div>
+
+    <div class="nav-group-label">Pilotage</div>
+    <div class="nav-item active" data-view="dashboard">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+      Tableau de bord
+    </div>
+    <div class="nav-item" data-view="pipeline">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M6 12h12M10 18h4"/></svg>
+      Pipeline commercial
+    </div>
+
+    <div class="nav-group-label">Relation client</div>
+    <div class="nav-item" data-view="prospects">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M16 7a3 3 0 0 1 0 6m4.5 6a5 5 0 0 0-4-4.9"/></svg>
+      Prospects
+      <span class="badge-count">37</span>
+    </div>
+    <div class="nav-item" data-view="clients">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16v13H4z"/><path d="M9 7V4h6v3M4 12h16"/></svg>
+      Clients &amp; Contrats
+    </div>
+    <div class="nav-item" data-view="etudes">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h10l3 4v14H4V3z"/><path d="M8 11h8M8 15h8M8 7h4"/></svg>
+      Études gratuites
+      <span class="badge-count">12</span>
+    </div>
+
+    <div class="nav-group-label">Réseau</div>
+    <div class="nav-item" data-view="agenda">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9h18M8 2.5v4M16 2.5v4"/></svg>
+      Agenda &amp; RDV
+    </div>
+
+    <div class="sidebar-foot">
+      <div class="advisor">
+        <div class="avatar av1">ML</div>
+        <div class="meta">
+          <div class="nm">Marc Lefèvre</div>
+          <div class="rl">Conseiller prévoyance</div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <div class="main">
+    <header class="topbar">
+      <div class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="text" placeholder="Rechercher un prospect, un contrat, un métier…" />
+      </div>
+      <div class="topbar-actions">
+        <button class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg>
+          Nouveau prospect
+        </button>
+        <div class="icon-btn"><span class="dot"></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 7 3 9H3c0-2 3-2 3-9"/><path d="M10.5 21a1.5 1.5 0 0 0 3 0"/></svg></div>
+        <div class="icon-btn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M19 12a7 7 0 0 0-.1-1l2-1.6-2-3.4-2.4 1a7 7 0 0 0-1.7-1l-.4-2.5H9.6L9.2 5a7 7 0 0 0-1.7 1l-2.4-1-2 3.4L5.1 11a7 7 0 0 0 0 2l-2 1.6 2 3.4 2.4-1a7 7 0 0 0 1.7 1l.4 2.5h4.8l.4-2.5a7 7 0 0 0 1.7-1l2.4 1 2-3.4-2-1.6a7 7 0 0 0 .1-1z"/></svg></div>
+      </div>
+    </header>
+
+    <main class="content">
+
+      <!-- ====================================================== DASHBOARD -->
+      <section class="view active" id="dashboard">
+        <div class="page-head">
+          <div>
+            <h1>Bonjour Marc 👋</h1>
+            <div class="sub">Voici l'activité de votre portefeuille prévoyance — Juin 2026</div>
+          </div>
+          <div style="display:flex;gap:10px">
+            <button class="btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Exporter</button>
+            <button class="btn btn-primary">+ Lancer une étude</button>
+          </div>
+        </div>
+
+        <!-- KPIs -->
+        <div class="kpi-grid">
+          <div class="kpi">
+            <div class="kpi-top">
+              <div class="kpi-ic ic-blue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0M16 7a3 3 0 0 1 0 6"/></svg></div>
+            </div>
+            <div class="kpi-label">Prospects actifs</div>
+            <div class="kpi-val">248</div>
+            <div class="kpi-delta delta-up">▲ 12% <span style="color:var(--muted);font-weight:500">vs mois dernier</span></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-top">
+              <div class="kpi-ic ic-amber"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h10l3 4v14H4V3z"/><path d="M8 11h8M8 15h8"/></svg></div>
+            </div>
+            <div class="kpi-label">Études en cours</div>
+            <div class="kpi-val">37</div>
+            <div class="kpi-delta delta-up">▲ 8 <span style="color:var(--muted);font-weight:500">nouvelles cette semaine</span></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-top">
+              <div class="kpi-ic ic-green"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7 9.5 17.5 4 12"/></svg></div>
+            </div>
+            <div class="kpi-label">Contrats signés (mois)</div>
+            <div class="kpi-val">19</div>
+            <div class="kpi-delta delta-up">▲ 19% <span style="color:var(--muted);font-weight:500">taux conv. 31%</span></div>
+          </div>
+          <div class="kpi">
+            <div class="kpi-top">
+              <div class="kpi-ic ic-purple"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+            </div>
+            <div class="kpi-label">Commissions (mois)</div>
+            <div class="kpi-val">42 800 €</div>
+            <div class="kpi-delta delta-up">▲ 6 240 € <span style="color:var(--muted);font-weight:500">récurrent</span></div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <!-- Funnel -->
+          <div class="card">
+            <div class="card-head"><h3>Tunnel de conversion</h3><span class="link" data-view="pipeline">Voir le pipeline →</span></div>
+            <div class="card-body">
+              <div class="funnel">
+                <div class="funnel-row">
+                  <div class="fl"><b>Nouveaux leads</b><span>248 · 100%</span></div>
+                  <div class="bar"><span style="width:100%"></span></div>
+                </div>
+                <div class="funnel-row">
+                  <div class="fl"><b>Étude gratuite envoyée</b><span>164 · 66%</span></div>
+                  <div class="bar"><span style="width:66%"></span></div>
+                </div>
+                <div class="funnel-row">
+                  <div class="fl"><b>Devis personnalisé</b><span>112 · 45%</span></div>
+                  <div class="bar"><span style="width:45%"></span></div>
+                </div>
+                <div class="funnel-row">
+                  <div class="fl"><b>RDV conseiller</b><span>78 · 31%</span></div>
+                  <div class="bar"><span style="width:31%"></span></div>
+                </div>
+                <div class="funnel-row">
+                  <div class="fl"><b>Contrat signé</b><span>77 · 31%</span></div>
+                  <div class="bar"><span style="width:30%"></span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RDV -->
+          <div class="card">
+            <div class="card-head"><h3>Prochains RDV</h3><span class="link" data-view="agenda">Agenda →</span></div>
+            <div class="card-body" style="padding-top:6px">
+              <div class="rdv">
+                <div class="when"><div class="d">19</div><div class="m">Juin</div><div class="h">09:30</div></div>
+                <div class="rdv-b"><div class="t">Dr. Camille Rousseau</div><div class="s">Présentation devis · Médecin généraliste</div></div>
+              </div>
+              <div class="rdv">
+                <div class="when"><div class="d">19</div><div class="m">Juin</div><div class="h">14:00</div></div>
+                <div class="rdv-b"><div class="t">Me Antoine Berger</div><div class="s">Signature contrat · Avocat</div></div>
+              </div>
+              <div class="rdv">
+                <div class="when"><div class="d">20</div><div class="m">Juin</div><div class="h">11:15</div></div>
+                <div class="rdv-b"><div class="t">Sophie Marchand</div><div class="s">Étude besoins · Infirmière libérale</div></div>
+              </div>
+              <div class="rdv">
+                <div class="when"><div class="d">21</div><div class="m">Juin</div><div class="h">16:45</div></div>
+                <div class="rdv-b"><div class="t">Nadia El Amrani</div><div class="s">Relance devis · Gérante SARL</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2 mt">
+          <!-- Activity feed -->
+          <div class="card">
+            <div class="card-head"><h3>Activité récente</h3></div>
+            <div class="card-body" style="padding-top:8px">
+              <div class="feed">
+                <div class="feed-item">
+                  <div class="feed-ic ic-green"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 7 9.5 17.5 4 12"/></svg></div>
+                  <div><div class="ft"><b>Julien Faure</b> a signé un contrat <span class="badge b-blue">Swiss Life · 168€/mois</span></div><div class="fm">Commerçant — Lyon 3e</div></div>
+                  <div class="fw">il y a 2 h</div>
+                </div>
+                <div class="feed-item">
+                  <div class="feed-ic ic-blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 3h10l3 4v14H4V3z"/></svg></div>
+                  <div><div class="ft">Étude gratuite envoyée à <b>Karim Benali</b></div><div class="fm">Artisan BTP (maçon) — devis sous 48h</div></div>
+                  <div class="fw">il y a 4 h</div>
+                </div>
+                <div class="feed-item">
+                  <div class="feed-ic ic-amber"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v5l3 2"/><circle cx="12" cy="12" r="9"/></svg></div>
+                  <div><div class="ft"><b>Sophie Marchand</b> — questionnaire médical reçu</div><div class="fm">Sélection médicale en cours</div></div>
+                  <div class="fw">hier</div>
+                </div>
+                <div class="feed-item">
+                  <div class="feed-ic ic-purple"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+                  <div><div class="ft">Renouvellement annuel — <b>Me Antoine Berger</b></div><div class="fm">Bonus fidélité appliqué : 2 jours de carence offerts</div></div>
+                  <div class="fw">hier</div>
+                </div>
+                <div class="feed-item">
+                  <div class="feed-ic ic-blue"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/></svg></div>
+                  <div><div class="ft">Nouveau lead entrant : <b>Nadia El Amrani</b></div><div class="fm">Source : formulaire « étude gratuite » du site</div></div>
+                  <div class="fw">2 j</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Répartition par métier + assureurs -->
+          <div class="card">
+            <div class="card-head"><h3>Portefeuille par métier</h3></div>
+            <div class="card-body">
+              <div class="funnel">
+                <div class="funnel-row"><div class="fl"><b>Professions libérales (santé)</b><span>38%</span></div><div class="bar"><span style="width:38%"></span></div></div>
+                <div class="funnel-row"><div class="fl"><b>Artisans BTP</b><span>24%</span></div><div class="bar"><span style="width:24%"></span></div></div>
+                <div class="funnel-row"><div class="fl"><b>Commerçants</b><span>18%</span></div><div class="bar"><span style="width:18%"></span></div></div>
+                <div class="funnel-row"><div class="fl"><b>Gérants majoritaires SARL</b><span>13%</span></div><div class="bar"><span style="width:13%"></span></div></div>
+                <div class="funnel-row"><div class="fl"><b>Avocats &amp; juridique</b><span>7%</span></div><div class="bar"><span style="width:7%"></span></div></div>
+              </div>
+              <div style="margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:flex;gap:22px;flex-wrap:wrap">
+                <div><div style="color:var(--muted);font-size:12px">Assureurs partenaires</div>
+                  <div style="display:flex;gap:14px;margin-top:8px;flex-wrap:wrap">
+                    <span class="insurer"><span class="ins-dot" style="background:#c8102e"></span>Swiss Life · 61%</span>
+                    <span class="insurer"><span class="ins-dot" style="background:#0a2540"></span>Generali · 24%</span>
+                    <span class="insurer"><span class="ins-dot" style="background:#00008f"></span>AXA · 15%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================== PROSPECTS -->
+      <section class="view" id="prospects">
+        <div class="page-head">
+          <div>
+            <h1>Prospects</h1>
+            <div class="sub">37 prospects en cours de qualification · 12 études gratuites à traiter</div>
+          </div>
+          <button class="btn btn-primary">+ Nouveau prospect</button>
+        </div>
+
+        <div class="card">
+          <div class="toolbar">
+            <span class="chip active">Tous</span>
+            <span class="chip">Nouveau lead</span>
+            <span class="chip">Étude gratuite</span>
+            <span class="chip">Devis envoyé</span>
+            <span class="chip">RDV planifié</span>
+            <span class="spacer"></span>
+            <button class="btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></svg>Filtres</button>
+          </div>
+          <div class="table-wrap">
+            <table class="tbl">
+              <thead>
+                <tr><th>Prospect</th><th>Métier (TNS)</th><th>Statut pipeline</th><th>Source</th><th>Revenu déclaré</th><th>Conseiller</th><th>Dernière activité</th></tr>
+              </thead>
+              <tbody id="prospect-rows"><!-- injected by app.js --></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================== PIPELINE -->
+      <section class="view" id="pipeline">
+        <div class="page-head">
+          <div>
+            <h1>Pipeline commercial</h1>
+            <div class="sub">Glissez un prospect d'une étape à l'autre — valeur pondérée du pipe : <b>78 400 €</b> de commissions potentielles</div>
+          </div>
+          <button class="btn btn-primary">+ Ajouter au pipe</button>
+        </div>
+        <div class="kanban" id="kanban"><!-- injected by app.js --></div>
+      </section>
+
+      <!-- ====================================================== CLIENTS -->
+      <section class="view" id="clients">
+        <div class="page-head">
+          <div>
+            <h1>Clients &amp; Contrats</h1>
+            <div class="sub">Portefeuille de contrats prévoyance actifs et cotisations associées</div>
+          </div>
+          <button class="btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Exporter portefeuille</button>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi"><div class="kpi-label">Contrats actifs</div><div class="kpi-val">183</div></div>
+          <div class="kpi"><div class="kpi-label">Cotisation moy. / mois</div><div class="kpi-val">142 €</div></div>
+          <div class="kpi"><div class="kpi-label">Taux de résiliation</div><div class="kpi-val">2,1%</div></div>
+          <div class="kpi"><div class="kpi-label">Encours commissions/an</div><div class="kpi-val">312 k€</div></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><h3>Contrats prévoyance</h3><span class="link">183 contrats</span></div>
+          <div class="table-wrap">
+            <table class="tbl">
+              <thead>
+                <tr><th>Client</th><th>Métier</th><th>Assureur</th><th>Garanties</th><th>Cotisation</th><th>Statut</th></tr>
+              </thead>
+              <tbody id="contract-rows"><!-- injected by app.js --></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================== ÉTUDES -->
+      <section class="view" id="etudes">
+        <div class="page-head">
+          <div>
+            <h1>Études gratuites</h1>
+            <div class="sub">Demandes d'étude entrantes — engagement GIEA : réponse sous 48h</div>
+          </div>
+          <button class="btn btn-primary">+ Saisir une demande</button>
+        </div>
+        <div class="grid-2b" id="etude-cards"><!-- injected by app.js --></div>
+      </section>
+
+      <!-- ====================================================== AGENDA -->
+      <section class="view" id="agenda">
+        <div class="page-head">
+          <div>
+            <h1>Agenda &amp; RDV</h1>
+            <div class="sub">Vos rendez-vous conseiller de la semaine</div>
+          </div>
+          <button class="btn btn-primary">+ Planifier un RDV</button>
+        </div>
+        <div class="card">
+          <div class="card-body" id="agenda-list"><!-- injected by app.js --></div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<!-- ============ DRAWER (fiche prospect) ============ -->
+<div class="drawer-overlay" id="overlay"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <div class="close" id="drawer-close"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg></div>
+    <div class="person" style="gap:14px">
+      <div class="avatar av1" id="d-avatar" style="width:52px;height:52px;font-size:18px">CR</div>
+      <div>
+        <div style="font-size:18px;font-weight:700" id="d-name">Dr. Camille Rousseau</div>
+        <div class="metier" id="d-metier">Médecin généraliste · Bordeaux</div>
+        <div style="margin-top:7px" id="d-badge"><span class="badge b-amber"><span class="pip pip-amber"></span>Étude gratuite</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="drawer-body">
+    <div class="drawer-section">
+      <h4>Coordonnées</h4>
+      <div class="kv"><span class="k">Téléphone</span><span class="v" id="d-tel">06 12 34 56 78</span></div>
+      <div class="kv"><span class="k">Email</span><span class="v" id="d-email">c.rousseau@cabinet.fr</span></div>
+      <div class="kv"><span class="k">Régime obligatoire</span><span class="v">SSI (ex-RSI)</span></div>
+      <div class="kv"><span class="k">Revenu non-salarié</span><span class="v" id="d-revenu">82 000 € / an</span></div>
+    </div>
+
+    <div class="drawer-section">
+      <h4>Garanties simulées</h4>
+      <div class="guarantee-row"><span class="gn">Indemnités journalières</span><span class="gv">180 €/jour · franchise 3j</span></div>
+      <div class="guarantee-row"><span class="gn">Capital invalidité (dès 1%)</span><span class="gv">250 000 €</span></div>
+      <div class="guarantee-row"><span class="gn">Capital décès</span><span class="gv">300 000 €</span></div>
+      <div class="guarantee-row"><span class="gn">Exonération des cotisations</span><span class="gv">dès 30 j d'arrêt</span></div>
+      <div class="guarantee-row"><span class="gn">Capital reconversion (exclu. GIEA)</span><span class="gv">Inclus</span></div>
+      <div class="kv" style="margin-top:10px"><span class="k">Cotisation estimée</span><span class="v" style="color:var(--blue);font-size:15px" id="d-cotis">196 € / mois</span></div>
+    </div>
+
+    <div class="drawer-section">
+      <h4>Historique</h4>
+      <div class="timeline">
+        <div class="tl-item"><div class="tt">Étude gratuite générée</div><div class="td">18 juin 2026 · auto via formulaire site</div></div>
+        <div class="tl-item"><div class="tt">Appel de qualification</div><div class="td">18 juin 2026 · besoins confirmés</div></div>
+        <div class="tl-item"><div class="tt">RDV de présentation planifié</div><div class="td">19 juin 2026 · 09:30</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="drawer-foot">
+    <button class="btn btn-primary" style="flex:1">Générer le devis</button>
+    <button class="btn">Planifier un RDV</button>
+  </div>
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>
